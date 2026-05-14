@@ -1,0 +1,125 @@
+/* =============================================
+   APPLE CLONE — components.css
+   ============================================= */
+
+/* SCROLL PROGRESS */
+#scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  width: 0%; height: 3px;
+  background: linear-gradient(90deg, var(--apple-blue), var(--apple-purple));
+  z-index: 10000;
+  transition: width 0.1s ease;
+}
+
+/* NAVBAR */
+.apple-nav {
+  height: var(--nav-h);
+  background: rgba(0,0,0,.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  transition: background var(--transition);
+  z-index: 9999;
+  font-size: 13px;
+}
+.apple-nav.scrolled {
+  background: rgba(29,29,31,.88);
+  border-color: rgba(255,255,255,.14);
+}
+
+.apple-logo { color: #fff; transition: opacity .2s; }
+.apple-logo:hover { opacity: .7; color:#fff; }
+
+.apple-link {
+  font-size: 12px !important;
+  color: rgba(255,255,255,.8) !important;
+  padding: 0 8px !important;
+  transition: color .2s;
+}
+.apple-link:hover { color: #fff !important; }
+
+.btn-signin {
+  font-size: 12px;
+  color: rgba(255,255,255,.8);
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 20px;
+  padding: 4px 14px;
+  cursor: pointer;
+  transition: all .2s;
+  text-decoration: none;
+}
+.btn-signin:hover { color:#fff; border-color:rgba(255,255,255,.6); }
+
+.btn-signup {
+  font-size: 12px;
+  color: #fff;
+  background: var(--apple-blue);
+  border: 1px solid var(--apple-blue);
+  border-radius: 20px;
+  padding: 4px 14px;
+  cursor: pointer;
+  transition: all .2s;
+  text-decoration: none;
+}
+.btn-signup:hover { background: #0077ed; }
+
+/* MOBILE NAVBAR & TOGGLER */
+.navbar-toggler { padding: 0; width: 40px; height: 40px; position: relative; }
+.toggler-icon { color: #fff; font-size: 24px; line-height: 40px; }
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: fixed; top: var(--nav-h); left: 0; width: 100%; height: calc(100vh - var(--nav-h));
+    background: #000; padding: 40px 10%; display: block;
+    transform: translateY(-100%); transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 9998; overflow-y: auto;
+  }
+  .navbar-collapse.show { transform: translateY(0); }
+  .navbar-nav { gap: 20px !important; }
+  .apple-link { font-size: 24px !important; font-weight: 600; padding: 10px 0 !important; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .mobile-auth { margin-top: 40px; flex-direction: column; gap: 15px; }
+  .mobile-auth .btn-signin, .mobile-auth .btn-signup { font-size: 16px; padding: 12px; text-align: center; }
+}
+  padding: 4px 14px;
+  cursor: pointer;
+  transition: all .2s;
+  text-decoration: none;
+}
+.btn-signup:hover { background: #0077ed; }
+
+/* MEGA MENU */
+.mega-menu-wrapper {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  width: 100%;
+  background: var(--mega-bg);
+  backdrop-filter: saturate(180%) blur(20px);
+  z-index: 9998;
+  display: none;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.mega-menu-wrapper.open {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+.mega-menu-inner { padding: 28px 5%; }
+.mega-col-title { font-size: 11px; font-weight: 600; color: #888; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
+.mega-link { display: block; font-size: 13px; color: #ccc; text-decoration: none; margin-bottom: 8px; transition: color .15s; }
+.mega-link:hover { color: #fff; }
+.mega-link strong { display: block; color: #f5f5f7; font-weight: 600; font-size: 14px; }
+.mega-link span { color: #888; font-size: 12px; }
+.mega-featured-img { width: 100%; border-radius: 16px; object-fit: cover; height: 140px; transition: transform .4s ease; }
+.mega-featured-img:hover { transform: scale(1.04); }
+
+/* FOOTER */
+.apple-footer { background: var(--apple-dark); border-top: 1px solid rgba(255,255,255,.08); padding: 40px 5%; }
+.footer-heading { font-size: .8rem; font-weight: 600; color: #f5f5f7; margin-bottom: .8rem; }
+.footer-links li a { font-size: .8rem; color: var(--apple-grey); text-decoration: none; transition: color .2s; }
+.footer-links li a:hover { color: #f5f5f7; }
+.footer-links li { margin-bottom: .4rem; list-style: none; }

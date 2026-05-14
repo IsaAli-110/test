@@ -1,0 +1,29 @@
+/* ===================================
+   airpods.css — AirPods Specific
+   =================================== */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 5% 60px;
+}
+
+.hero h1 { font-size: clamp(3.5rem, 8vw, 6rem); margin-bottom: 20px; }
+
+.hero-img { width: 100%; max-width: 800px; margin: 4rem auto 0; display: flex; justify-content: center; }
+.hero-img img { width: 100%; max-width: 600px; height: auto; object-fit: contain; filter: drop-shadow(0 20px 60px rgba(191, 90, 242, 0.2)); }
+
+.btn-group-custom { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary-custom { background: #0071e3; color: #fff; border-radius: 30px; padding: 14px 32px; font-size: 1rem; font-weight: 600; }
+
+.lineup { padding: 80px 5%; background: #111; }
+.lineup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 1000px; margin: 0 auto; }
+.lineup-card { background: #1c1c1e; border-radius: 20px; padding: 32px 24px; text-align: center; border: 1px solid rgba(255,255,255,.06); }
+.lineup-card img { width: 120px; height: 120px; object-fit: contain; margin: 0 auto 16px; }
+.lineup-card .price { font-size: 1rem; color: #0071e3; font-weight: 600; margin-top: 12px; }
+
+.section-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; text-align: center; margin-bottom: 48px; }

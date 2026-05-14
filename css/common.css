@@ -1,0 +1,177 @@
+/* ===================================
+   common.css — Shared Product Styles
+   =================================== */
+
+/* Shared Nav */
+.page-nav {
+  position: fixed; top: 0; left: 0; width: 100%;
+  background: rgba(0,0,0,.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 5%; height: 56px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  z-index: 9999;
+}
+.page-nav span { font-weight: 700; font-size: 15px; color: #fff; position: absolute; left: 50%; transform: translateX(-50%); }
+.nav-right { display: flex; align-items: center; gap: 16px; }
+.nav-right a { font-size: 12px; color: rgba(255,255,255,0.7) !important; text-decoration: none; transition: color 0.3s; }
+.nav-right a:hover { color: #fff !important; }
+
+/* Cool Back Button */
+.back-link, .cool-back-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px; color: #fff !important; font-size: 13px; font-weight: 500;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); backdrop-filter: blur(10px);
+  text-decoration: none;
+}
+.back-link:hover, .cool-back-btn:hover { background: rgba(255, 255, 255, 0.2); transform: translateX(-4px); border-color: rgba(255, 255, 255, 0.3); }
+
+/* Shared Page Hero */
+.page-hero {
+  min-height: 100vh; padding: 100px 8% 60px;
+  display: flex; align-items: center; gap: 60px; flex-wrap: wrap;
+  background: #000; color: #fff;
+}
+.page-hero h1 { font-size: clamp(2.5rem, 6vw, 4.2rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.05; }
+.hero-text { flex: 1; min-width: 300px; }
+.hero-img { flex: 1; min-width: 300px; text-align: center; }
+.hero-img img { 
+  width: 100%; max-width: 600px; object-fit: contain; 
+  border-radius: 24px; 
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Shared Footer */
+.page-footer {
+  background: #1d1d1f; padding: 32px 5%;
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid rgba(255,255,255,.08); flex-wrap: wrap; gap: 12px;
+  color: #fff;
+}
+.page-footer p { color: #6e6e73; font-size: 12px; margin: 0; }
+
+.section-title { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700; text-align: center; margin-bottom: 48px; letter-spacing: -.03em; width: 100%; color: #fff; }
+
+/* Global Product Typography */
+.eyebrow { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem; color: #86868b; }
+.sub { font-size: 1.2rem; color: #86868b; max-width: 600px; line-height: 1.5; margin: 0 auto 2rem; }
+
+/* Buttons */
+/* Buttons */
+.btn-blue { 
+  background: #0071e3 !important; 
+  color: #fff !important; 
+  border-radius: 20px; 
+  padding: 5px 16px !important; 
+  font-size: 12px; 
+  text-decoration: none; 
+  font-weight: 600; 
+  transition: all 0.3s;
+}
+.btn-blue:hover { background: #0077ed !important; transform: scale(1.05); }
+
+/* Product Page Specific Layouts */
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; padding: 60px 8%; background: #000; }
+.feat-card { background: #1d1d1f; border-radius: 24px; padding: 40px; text-align: left; transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); }
+.feat-card:hover { transform: translateY(-10px); }
+.feat-label { font-size: 0.9rem; font-weight: 600; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.feat-card h3 { font-size: 1.8rem; font-weight: 700; margin-bottom: 16px; color: #fff; }
+.feat-sub { color: #86868b; line-height: 1.5; margin: 0; }
+
+.specs-section { background: #f5f5f7; padding: 80px 8%; color: #1d1d1f; }
+.specs-section h2 { font-size: 3.5rem; font-weight: 700; margin-bottom: 60px; text-align: left; }
+.specs-table { border-top: 1px solid #d2d2d7; }
+.spec-row { display: flex; padding: 24px 0; border-bottom: 1px solid #d2d2d7; }
+.spec-key { width: 30%; font-weight: 600; font-size: 1rem; }
+.spec-val { width: 70%; font-size: 1rem; color: #424245; }
+
+.cta-section { background: #000; padding: 100px 8%; text-align: center; color: #fff; }
+.cta-section h2 { font-size: 3rem; font-weight: 700; margin-bottom: 32px; }
+
+/* Buttons for Pages */
+.btn-primary-p { background: #fff; color: #000 !important; border-radius: 30px; padding: 12px 28px; font-weight: 600; text-decoration: none; display: inline-block; transition: all 0.3s; }
+.btn-primary-p:hover { opacity: 0.9; transform: scale(1.02); }
+.btn-ghost-p { background: transparent; color: #fff !important; border-radius: 30px; padding: 12px 28px; font-weight: 600; text-decoration: none; display: inline-block; border: 1px solid rgba(255,255,255,0.3); transition: all 0.3s; margin-left: 15px; }
+.btn-ghost-p:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+
+.zoom-img { transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1); }
+.zoom-img:hover { transform: scale(1.05); }
+
+@media (max-width: 768px) {
+  .spec-row { flex-direction: column; gap: 8px; }
+  .spec-key, .spec-val { width: 100%; }
+  .btn-ghost-p { margin-left: 0; margin-top: 15px; }
+}
+
+/* Store Grid & Cards */
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 60px 5%;
+  background: #000;
+}
+
+.store-card {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.store-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+
+.store-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.store-info {
+  position: relative;
+  z-index: 2;
+  padding: 40px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), transparent 50%, rgba(0,0,0,0.4));
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.store-card.light-card .store-info {
+  background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent 50%, rgba(255,255,255,0.2));
+}
+
+.store-info h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.store-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.8);
+}
+
+.gradient-text-purple {
+  background: linear-gradient(135deg, #bf5af2, #ff375f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

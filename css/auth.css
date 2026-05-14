@@ -1,0 +1,158 @@
+/* =============================================
+   APPLE CLONE — auth.css
+   Premium Authentication Styles
+   ============================================= */
+
+.auth-body {
+  background: #000 !important;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  padding: 20px;
+}
+
+.auth-card {
+  background: rgba(28, 28, 30, 0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 32px;
+  padding: 50px 40px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  animation: authFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes authFadeIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.auth-card .apple-logo {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 30px;
+  color: #fff;
+}
+.auth-card .apple-logo svg { width: 100%; height: 100%; fill: currentColor; }
+
+.auth-card h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+  text-align: center;
+  color: #fff !important;
+}
+
+.sub-text {
+  text-align: center;
+  color: #86868b;
+  margin-bottom: 40px;
+  font-size: 1.05rem;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #0071e3 !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  transition: opacity 0.2s;
+}
+.back-home:hover { opacity: 0.7; }
+
+/* Form Styles */
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #86868b;
+  margin-bottom: 8px;
+  margin-left: 4px;
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 14px !important;
+  padding: 14px 18px !important;
+  color: #fff !important;
+  font-size: 1rem !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.15) !important;
+}
+
+.btn-apple {
+  width: 100%;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 14px;
+  padding: 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 10px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.btn-apple:hover { transform: scale(1.02); opacity: 0.9; }
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 30px 0;
+  color: #424245;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.divider:not(:empty)::before { margin-right: .75em; }
+.divider:not(:empty)::after { margin-left: .75em; }
+
+.btn-google {
+  width: 100%;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-weight: 500;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.btn-google:hover { background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.4); }
+
+.footer-links {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #86868b;
+  line-height: 1.6;
+}
+.footer-links a {
+  color: #0071e3;
+  text-decoration: none;
+}
+.footer-links a:hover { text-decoration: underline; }

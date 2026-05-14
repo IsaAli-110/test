@@ -1,0 +1,130 @@
+/* =============================================
+   APPLE CLONE — home.css
+   ============================================= */
+
+/* HERO SECTION */
+.hero-dark {
+  background: #000;
+  padding-top: calc(var(--nav-h) + 60px);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.hero-title { font-size: clamp(3rem, 10vw, 6.5rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; margin-bottom: 12px; text-align: center; }
+.hero-sub { font-size: clamp(1.1rem, 3vw, 2rem); font-weight: 300; margin-bottom: 1.2rem; text-align: center; }
+.cta-links { display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.apple-cta-link { font-size: clamp(.9rem, 1.5vw, 1.1rem); text-decoration: none; transition: opacity .2s; }
+.apple-cta-link:hover { opacity: .7; text-decoration: underline; }
+
+.hero-img-wrap { width: 100%; margin-top: 3rem; overflow: hidden; }
+.hero-device {
+  width: auto; max-width: 100%; max-height: 80vh; object-fit: contain; margin: 0 auto;
+  opacity: 0; transform: translateY(50px) scale(0.95);
+  transition: opacity 1.2s ease, transform 1.6s cubic-bezier(0.16,1,.3,1);
+  filter: drop-shadow(0 30px 60px rgba(0,0,0,.8));
+  border-radius: 40px; border: 1px solid rgba(255,255,255,0.2);
+}
+.hero-device.loaded { opacity: 1; transform: translateY(0) scale(1); }
+
+/* PRODUCT SECTIONS */
+.product-light { background: var(--apple-light); color: var(--apple-dark); }
+.product-dark { background: #000; color: #fff; }
+.product-row { min-height: 560px; align-items: center; }
+.product-title { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.08; margin-bottom: 1rem; }
+.product-sub { font-size: 1.1rem; line-height: 1.7; max-width: 440px; }
+.product-img { width: 100%; height: 100%; object-fit: cover; border-radius: 32px; transition: transform .8s cubic-bezier(0.16,1,.3,1); }
+.product-img:hover { transform: scale(1.04); }
+
+/* BENTO & MINI CARDS */
+.bento-card, .mini-card {
+  position: relative; border: 1px solid rgba(255,255,255,.05);
+  border-radius: 28px; transition: transform .6s cubic-bezier(0.16,1,0.3,1), box-shadow .6s;
+  cursor: pointer; overflow: hidden;
+}
+.bento-card { min-height: 480px; display: flex; flex-direction: column; }
+.mini-card { min-height: 440px; display: flex; flex-direction: column; justify-content: flex-start; padding: 30px !important; }
+
+.bento-card:hover, .mini-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: 0 30px 60px rgba(0,0,0,0.6); }
+
+.bento-device-img { 
+  width: 100%; height: 450px; 
+  object-fit: cover; margin-bottom: 0;
+  transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); 
+  display: block;
+}
+.bento-ipad-img { 
+  width: 100%; height: 450px; 
+  object-fit: cover; margin-bottom: 0;
+  transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); 
+  display: block;
+}
+.watch-img { 
+  width: auto; max-width: 90%; height: 300px; 
+  object-fit: contain; margin: 0 auto 30px;
+  transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); 
+  display: block;
+}
+.bento-card:hover img { transform: scale(1.05); }
+
+.dark-card { background: #1d1d1f !important; color: #fff !important; }
+.light-card { background: #f5f5f7 !important; color: #1d1d1f !important; }
+
+/* Matching Backgrounds for Seamless Look */
+.bento-iphone { background: #f2f2f2 !important; color: #1d1d1f !important; }
+.bento-iphone .bento-title { color: #1d1d1f !important; }
+
+.bento-watch { background: #ffffff !important; color: #1d1d1f !important; }
+.bento-watch .bento-title { color: #1d1d1f !important; }
+.light-card .bento-title, .light-card .product-title { color: #1d1d1f !important; }
+
+/* Color-Coded Ambient Borders (Aura Effect) */
+.bento-iphone { border-color: rgba(255, 115, 0, 0.15) !important; }
+.bento-iphone:hover { box-shadow: 0 0 30px rgba(255, 115, 0, 0.15), 0 30px 60px rgba(0,0,0,0.6) !important; border-color: rgba(255, 115, 0, 0.4) !important; }
+
+.bento-watch { border-color: rgba(255, 59, 48, 0.15) !important; }
+.bento-watch:hover { box-shadow: 0 0 30px rgba(255, 59, 48, 0.15), 0 30px 60px rgba(0,0,0,0.6) !important; border-color: rgba(255, 59, 48, 0.4) !important; }
+
+.bento-ipad { border-color: rgba(175, 82, 222, 0.15) !important; }
+.bento-ipad:hover { box-shadow: 0 0 30px rgba(175, 82, 222, 0.15), 0 30px 60px rgba(0,0,0,0.6) !important; border-color: rgba(175, 82, 222, 0.4) !important; }
+
+.bento-mac { border-color: rgba(0, 199, 190, 0.15) !important; }
+.bento-mac:hover { box-shadow: 0 0 30px rgba(0, 199, 190, 0.15), 0 30px 60px rgba(0,0,0,0.6) !important; border-color: rgba(0, 199, 190, 0.4) !important; }
+
+/* SLIDER / CAROUSEL */
+.slider-section { background: #000; padding: 80px 0; }
+.slide-card { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: 500px; padding: 60px; overflow: hidden; gap: 40px; }
+.slide-img { flex: 1; width: 50%; max-height: 400px; object-fit: cover; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,.4); transition: transform 1s cubic-bezier(0.16,1,.3,1); }
+.carousel-item.active .slide-img { transform: scale(1.04); }
+
+.carousel-control-prev, .carousel-control-next { width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; top: 50%; transform: translateY(-50%); backdrop-filter: blur(10px); opacity: 0.5; transition: all 0.3s; z-index: 10; }
+.carousel-control-prev:hover, .carousel-control-next:hover { background: rgba(255,255,255,0.2); opacity: 1; }
+.carousel-control-prev { left: -25px; }
+.carousel-control-next { right: -25px; }
+.carousel-arrow { font-size: 24px; color: #fff; line-height: 1; }
+
+#appleCarousel { overflow: visible; }
+
+/* VISION SECTION */
+.vision-img { 
+  border: 1px solid rgba(175, 82, 222, 0.3); 
+  border-radius: 40px; 
+  box-shadow: 0 0 40px rgba(175, 82, 222, 0.1); 
+  transition: all 0.6s cubic-bezier(0.16,1,0.3,1); 
+}
+.vision-img:hover { 
+  border-color: rgba(175, 82, 222, 0.6); 
+  box-shadow: 0 0 60px rgba(175, 82, 222, 0.2); 
+  transform: scale(1.02); 
+}
+
+/* RESPONSIVE OVERRIDES */
+@media (max-width: 991px) {
+  .slide-card { flex-direction: column; padding: 40px 24px; text-align: center; }
+  .slide-img { width: 100%; max-height: 240px; }
+}
+@media (max-width: 768px) {
+  .hero-title { font-size: clamp(2.5rem, 10vw, 4rem); }
+  .product-row { min-height: auto; }
+}

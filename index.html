@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple</title>
+    <meta name="description"
+        content="Apple designs iPhone, Mac, iPad, Apple Watch, and more. Discover the innovative world of Apple.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <!-- ====== PROGRESS BAR ====== -->
+    <div id="scroll-progress"></div>
+
+    <!-- ====== MEGA MENU OVERLAYS ====== -->
+    <div id="mega-store" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop</p><a class="mega-link"
+                        href="pages/store.html"><strong>Store</strong><span>Explore all products</span></a><a
+                        class="mega-link" href="pages/store.html">Today's Deals</a><a class="mega-link"
+                        href="pages/store.html">Finance Options</a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Quick Links</p><a class="mega-link" href="pages/iphone.html">iPhone</a><a
+                        class="mega-link" href="pages/mac.html">Mac</a><a class="mega-link"
+                        href="pages/ipad.html">iPad</a><a class="mega-link" href="pages/watch.html">Apple Watch</a><a
+                        class="mega-link" href="pages/airpods.html">AirPods</a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Services</p><a class="mega-link" href="pages/store.html">Apple TV+</a><a
+                        class="mega-link" href="pages/store.html">Apple Music</a><a class="mega-link"
+                        href="pages/store.html">iCloud</a><a class="mega-link" href="pages/store.html">Apple Arcade</a>
+                </div>
+                <div class="col-md-3">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1632661674596-df8be070a5c5?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="iPhone">
+                    </div>
+                    <p class="mega-link text-white small mt-2">iPhone 15 Pro — New</p>
+                </div>
+                <div class="col-md-3">
+                    <p class="mega-col-title">New</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="Mac">
+                    </div>
+                    <p class="mega-link text-white small mt-2">MacBook Pro M3 — Just arrived</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mega-mac" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore Mac</p><a class="mega-link" href="pages/mac.html"><strong>MacBook
+                            Pro</strong><span>From Rp24.999.000</span></a><a class="mega-link"
+                        href="pages/mac.html"><strong>MacBook Air</strong><span>From Rp16.499.000</span></a><a
+                        class="mega-link" href="pages/mac.html"><strong>iMac</strong><span>From Rp21.999.000</span></a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop Mac</p><a class="mega-link" href="pages/mac.html">Shop Mac</a><a
+                        class="mega-link" href="pages/mac.html">Mac Accessories</a><a class="mega-link"
+                        href="pages/mac.html">Apple Trade In</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="MacBook">
+                    </div>
+                    <p class="small text-secondary mt-2">MacBook Pro M3 — Mind-blowing performance</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mega-ipad" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore iPad</p><a class="mega-link" href="pages/ipad.html"><strong>iPad
+                            Pro</strong><span>M4. Thinpossible.</span></a><a class="mega-link"
+                        href="pages/ipad.html"><strong>iPad Air</strong><span>M2. Supercharged.</span></a><a
+                        class="mega-link" href="pages/ipad.html"><strong>iPad mini</strong><span>Mighty.
+                            Handy.</span></a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop iPad</p><a class="mega-link" href="pages/ipad.html">Shop iPad</a><a
+                        class="mega-link" href="pages/ipad.html">iPad Accessories</a><a class="mega-link"
+                        href="pages/ipad.html">Apple Pencil</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="iPad">
+                    </div>
+                    <p class="small text-secondary mt-2">iPad Pro — The thinnest Apple product ever</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mega-iphone" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore iPhone</p><a class="mega-link"
+                        href="pages/iphone.html"><strong>iPhone 15 Pro</strong><span>Titanium. So Pro.</span></a><a
+                        class="mega-link" href="pages/iphone.html"><strong>iPhone
+                            15</strong><span>Newphoria.</span></a><a class="mega-link"
+                        href="pages/iphone.html"><strong>iPhone SE</strong><span>A15 Bionic.</span></a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop iPhone</p><a class="mega-link" href="pages/iphone.html">Shop
+                        iPhone</a><a class="mega-link" href="pages/iphone.html">iPhone Accessories</a><a
+                        class="mega-link" href="pages/iphone.html">Apple Trade In</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="iPhone">
+                    </div>
+                    <p class="small text-secondary mt-2">iPhone 15 Pro — Titanium design</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mega-watch" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore Watch</p><a class="mega-link"
+                        href="pages/watch.html"><strong>Apple Watch Ultra 2</strong><span>The most rugged.</span></a><a
+                        class="mega-link" href="pages/watch.html"><strong>Apple Watch Series 9</strong><span>Smarter.
+                            Brighter.</span></a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop Watch</p><a class="mega-link" href="pages/watch.html">Shop Apple
+                        Watch</a><a class="mega-link" href="pages/watch.html">Watch Bands</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="Watch">
+                    </div>
+                    <p class="small text-secondary mt-2">Apple Watch Ultra 2 — Built for endurance</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="mega-vision" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore Vision</p><a class="mega-link"
+                        href="pages/vision.html"><strong>Apple Vision Pro</strong><span>Spatial computing. From
+                            $3,499.</span></a><a class="mega-link" href="pages/vision.html">visionOS</a><a
+                        class="mega-link" href="pages/vision.html">Apps & Games</a><a class="mega-link"
+                        href="pages/vision.html">Developer Resources</a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop Vision</p><a class="mega-link" href="pages/vision.html">Buy Apple
+                        Vision Pro</a><a class="mega-link" href="pages/vision.html">Vision Pro Accessories</a><a
+                        class="mega-link" href="pages/vision.html">Book a Demo</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?q=80&w=600&auto=format&fit=crop"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="Vision Pro">
+                    </div>
+                    <p class="small text-secondary mt-2">Apple Vision Pro — Era of spatial computing</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mega-airpods" class="mega-menu-wrapper">
+        <div class="mega-menu-inner">
+            <div class="row g-4">
+                <div class="col-md-2">
+                    <p class="mega-col-title">Explore AirPods</p><a class="mega-link"
+                        href="pages/airpods.html"><strong>AirPods Pro 2</strong><span>Adaptive Audio. Silence,
+                            reimagined.</span></a><a class="mega-link" href="pages/airpods.html"><strong>AirPods
+                            3</strong><span>Spatial audio & Adaptive EQ.</span></a><a class="mega-link"
+                        href="pages/airpods.html"><strong>AirPods Max</strong><span>Premium over-ear. Pure
+                            sound.</span></a>
+                </div>
+                <div class="col-md-2">
+                    <p class="mega-col-title">Shop AirPods</p><a class="mega-link" href="pages/airpods.html">Shop
+                        AirPods</a><a class="mega-link" href="pages/airpods.html">Compare AirPods</a><a
+                        class="mega-link" href="pages/airpods.html">AirPods Accessories</a>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <p class="mega-col-title">Featured</p>
+                    <div
+                        style="background: #111; border-radius: 16px; overflow: hidden; height: 140px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="https://images.unsplash.com/photo-1606741965429-02919b156f94?q=80&w=400&auto=format"
+                            class="mega-featured-img mb-2"
+                            style="display: block; width: 100%; height: 140px; object-fit: cover;" alt="AirPods">
+                    </div>
+                    <p class="small text-secondary">AirPods Pro 2 — Adaptive Audio, now playing</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav id="main-nav" class="navbar navbar-expand-lg fixed-top apple-nav">
+        <div class="container-fluid px-3 px-lg-5">
+            <a class="navbar-brand apple-logo" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 814 1000">
+                    <path fill="currentColor"
+                        d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.9-155.5-127.4C46 790.7 0 663 0 541.8c0-207.5 135.4-317.3 268.4-317.3 99.8 0 182.6 65.8 244.9 65.8 59.5 0 153.6-69.7 267.1-69.7h9c-19.4 24.6-43 65.8-63.3 121.3zm-408.5-146.6c-13.2-66.1 24.8-136.4 65.1-179.1 47.5-50.6 124.4-85 190.5-85 4.8 0 9.5.6 13.2 1.9-4.5 68-31 135.4-75.8 184C526.8 162 453.1 198.7 379.6 194.3z" />
+                </svg>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="toggler-icon">☰</span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+                <ul class="navbar-nav gap-0 gap-lg-2">
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/store.html"
+                            data-mega="mega-store">Store</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/mac.html"
+                            data-mega="mega-mac">Mac</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/ipad.html"
+                            data-mega="mega-ipad">iPad</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/iphone.html"
+                            data-mega="mega-iphone">iPhone</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/watch.html"
+                            data-mega="mega-watch">Watch</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/vision.html"
+                            data-mega="mega-vision">Vision</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/airpods.html"
+                            data-mega="mega-airpods">AirPods</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link apple-link" href="pages/contact.html">Contact</a></li>
+                </ul>
+                <!-- Mobile-only auth buttons inside collapse -->
+                <div class="mobile-auth d-flex d-lg-none">
+                    <a href="pages/signin.html" class="btn-signin">Sign In</a>
+                    <a href="pages/signup.html" class="btn-signup">Sign Up</a>
+                </div>
+            </div>
+            <div class="d-none d-lg-flex gap-2 align-items-center">
+                <a href="#" class="apple-icon-btn" title="Search">
+                    <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16">
+                        <path
+                            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.099zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z" />
+                    </svg>
+                </a>
+                <a href="#" class="apple-icon-btn" title="Bag">
+                    <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16">
+                        <path
+                            d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5z" />
+                    </svg>
+                </a>
+                <a href="pages/signin.html" class="btn-signin">Sign In</a>
+                <a href="pages/signup.html" class="btn-signup">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== HERO: iPhone 15 Pro ====== -->
+    <section id="iphone-section" class="hero-dark reveal-section">
+        <div class="text-center pt-5">
+            <p class="section-label label-orange">iPhone 15 Pro</p>
+            <h1 class="hero-title text-white">Titanium.</h1>
+            <p class="hero-sub text-gradient-warm">So strong. So light. So Pro.</p>
+            <div class="cta-links">
+                <a href="#" class="apple-cta-link text-apple-blue">Learn more ›</a>
+                <a href="pages/store.html" class="apple-cta-link text-apple-blue">Buy ›</a>
+            </div>
+        </div>
+        <div class="hero-img-wrap text-center">
+            <a href="pages/iphone.html">
+                <img src="https://www.apple.com/v/iphone-15-pro/c/images/overview/hero/iphone_15_pro_hero__cfqz8kqpxm2u_xlarge.jpg"
+                    onerror="this.src='https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=90&w=1200&auto=format&fit=crop'"
+                    alt="iPhone 15 Pro" class="hero-device float-anim" id="hero-phone">
+            </a>
+        </div>
+    </section>
+
+    <!-- ====== SLIDER: Highlights Carousel ====== -->
+    <section class="slider-section py-5">
+        <div class="container">
+            <h2 class="text-center text-white fw-bold mb-4 reveal-element"
+                style="font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.03em;">The latest. <span
+                    class="text-secondary">Take a look at what's new.</span></h2>
+            <div id="appleCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                data-bs-interval="4500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="3"></button>
+                </div>
+                <div class="carousel-inner rounded-4 overflow-hidden" style="border: 1px solid rgba(255,255,255,0.1);">
+                    <div class="carousel-item active">
+                        <div class="slide-card dark-slide">
+                            <div class="slide-content">
+                                <p class="slide-eyebrow text-orange">iPhone 15 Pro</p>
+                                <h3 class="slide-title text-white">Titanium.<br>So strong. So Pro.</h3>
+                                <a href="pages/iphone.html" class="slide-link">Shop now &rsaquo;</a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=90&w=900&auto=format&fit=crop"
+                                class="slide-img" alt="iPhone 15 Pro">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slide-card light-slide">
+                            <div class="slide-content">
+                                <p class="slide-eyebrow" style="color:#6e6e73;">MacBook Pro</p>
+                                <h3 class="slide-title" style="color:#1d1d1f;">Mind-blowing.<br>Head-turning.</h3>
+                                <a href="pages/mac.html" class="slide-link" style="color:#0071e3;">Shop now &rsaquo;</a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=90&w=900&auto=format&fit=crop"
+                                class="slide-img" alt="MacBook Pro">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slide-card" style="background:linear-gradient(135deg,#0a1628,#0d2b6b);">
+                            <div class="slide-content">
+                                <p class="slide-eyebrow text-cyan">iPad Pro</p>
+                                <h3 class="slide-title text-white">Thin­possible.</h3>
+                                <a href="pages/ipad.html" class="slide-link">Shop now &rsaquo;</a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=90&w=900&auto=format&fit=crop"
+                                class="slide-img" alt="iPad Pro">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slide-card" style="background:radial-gradient(ellipse at 50% 0%,#1a1035,#000);">
+                            <div class="slide-content">
+                                <p class="slide-eyebrow gradient-text-purple">Apple Vision Pro</p>
+                                <h3 class="slide-title text-white">Welcome to<br>spatial computing.</h3>
+                                <a href="pages/vision.html" class="slide-link">Explore &rsaquo;</a>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?q=90&w=900&auto=format&fit=crop"
+                                class="slide-img" alt="Vision Pro">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#appleCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-arrow">&#8249;</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#appleCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-arrow">&#8250;</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== MAC Section (Light) ====== -->
+
+    <section id="mac-section" class="product-light reveal-section">
+        <div class="container-fluid px-0">
+            <div class="row g-0 align-items-center product-row">
+                <div class="col-lg-6 p-5 p-lg-6 ps-lg-6 order-2 order-lg-1">
+                    <p class="section-label label-dark-sub">MacBook Pro</p>
+                    <h2 class="product-title text-dark">Mind-blowing.<br>Head-turning.</h2>
+                    <p class="product-sub text-muted">Supercharged by M3 Pro and M3 Max. With up to 22 hours battery and
+                        a stunning Liquid Retina XDR display. Built for the most demanding workflows.</p>
+                    <div class="cta-links mt-4">
+                        <a href="#" class="apple-cta-link text-apple-blue">Learn more ›</a>
+                        <a href="pages/store.html" class="btn btn-dark rounded-pill px-4 py-2 small ms-3">Buy</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2 product-img-col">
+                    <a href="pages/mac.html">
+                        <img src="https://www.apple.com/v/macbook-pro-14-and-16/c/images/overview/hero/macbook_pro_hero__evcd39ux37a6_large.jpg"
+                            onerror="this.src='https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=90&w=1200&auto=format&fit=crop'"
+                            alt="MacBook Pro" class="img-fluid scale-hover product-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== BENTO GRID: Ecosystem ====== -->
+    <section id="store-section" class="bento-section py-5">
+        <div class="container">
+            <h2 class="text-center bento-heading text-white mb-5 reveal-element">The Apple Lineup.<br><span
+                    class="text-secondary">Everything works together.</span></h2>
+
+            <div class="row g-3">
+                <!-- iPhone 15 -->
+                <div class="col-md-6 reveal-element">
+                    <div class="bento-card dark-card bento-iphone h-100">
+                        <div class="bento-text-top p-4 p-lg-5">
+                            <p class="bento-eyebrow text-orange">iPhone 15</p>
+                            <h3 class="bento-title text-white">New camera. New design. Newphoria.</h3>
+                        </div>
+                        <div class="bento-img-bottom text-center mt-auto">
+                            <a href="pages/iphone.html">
+                                <img src="https://www.apple.com/v/iphone-15/b/images/overview/hero/iphone_15__ezk4b87luhie_xlarge.jpg"
+                                    onerror="this.src='https://images.unsplash.com/photo-1724997816595-c235dc27c2ef?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'"
+                                    alt="iPhone 15" class="bento-device-img">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apple Watch -->
+                <div class="col-md-6 reveal-element">
+                    <div class="bento-card dark-card bento-watch h-100">
+                        <div class="bento-text-top p-4 p-lg-5">
+                            <p class="bento-eyebrow text-red">Apple Watch Series 9</p>
+                            <h3 class="bento-title text-white">Smarter. Brighter. Mightier.</h3>
+                        </div>
+                        <div class="text-center">
+                            <a href="pages/watch.html">
+                                <img src="https://www.apple.com/v/apple-watch-series-9/b/images/overview/hero/hero_static__fkhtk0e8k1u6_large.jpg"
+                                    onerror="this.src='https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=90&w=600&auto=format&fit=crop'"
+                                    alt="Apple Watch" class="watch-img">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- iPad Pro -->
+                <div class="col-md-5 reveal-element">
+                    <div class="bento-card light-card bento-ipad h-100 overflow-hidden">
+                        <div class="bento-text-top p-4 p-lg-5">
+                            <p class="bento-eyebrow text-purple">iPad Pro</p>
+                            <h3 class="bento-title text-dark">Thin­possible.</h3>
+                            <p class="text-muted small">The thinnest Apple product ever.</p>
+                        </div>
+                        <div class="text-center mt-auto">
+                            <a href="pages/ipad.html">
+                                <img src="https://www.apple.com/v/ipad-pro/am/images/overview/hero/ipad_pro_hero__fnauekwk80uu_xlarge.jpg"
+                                    onerror="this.src='https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=90&w=700&auto=format&fit=crop'"
+                                    alt="iPad Pro" class="bento-ipad-img">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MacBook Air -->
+                <div class="col-md-7 reveal-element">
+                    <div class="bento-card gradient-blue-card bento-mac h-100 overflow-hidden">
+                        <div class="bento-text-top p-4 p-lg-5">
+                            <p class="bento-eyebrow text-cyan">MacBook Air</p>
+                            <h3 class="bento-title text-white">Designed to go anywhere.<br>M3. From Rp24,999,000</h3>
+                        </div>
+                        <div class="text-center">
+                            <a href="pages/mac.html">
+                                <img src="https://www.apple.com/v/macbook-air-13-and-15-m3/b/images/overview/hero/hero_macbook_air_13_m3__bwjxplm8ehe2_xlarge.jpg"
+                                    onerror="this.src='https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?q=90&w=900&auto=format&fit=crop'"
+                                    alt="MacBook Air" class="bento-mac-img">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== iPad Full Section (Dark) ====== -->
+    <section id="ipad-section" class="product-dark reveal-section">
+        <div class="container text-center py-5">
+            <p class="section-label label-purple">iPad Air</p>
+            <h2 class="hero-title text-white">Supercharged<br>by M2.</h2>
+            <p class="hero-sub" style="color: #a1a1a6;">Powerful. Portable. Magical.</p>
+            <div class="cta-links">
+                <a href="#" class="apple-cta-link text-apple-blue">Learn more ›</a>
+                <a href="#" class="apple-cta-link text-apple-blue">Shop iPad ›</a>
+            </div>
+            <div class="text-center mt-5">
+                <a href="pages/ipad.html">
+                    <img src="https://www.apple.com/v/ipad-air/u/images/overview/hero/ipad_air__dn33ga6m7w2e_xlarge.jpg"
+                        onerror="this.src='https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=90&w=1200&auto=format&fit=crop'"
+                        alt="iPad Air" class="img-fluid full-product-img reveal-element">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Watch + AirPods (Light) ====== -->
+    <section id="watch-section" class="product-light py-5">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-md-6 reveal-element">
+                    <div class="mini-card dark-card text-center h-100 p-4 p-lg-5">
+                        <p class="bento-eyebrow text-red">Apple Watch Ultra 2</p>
+                        <h3 class="text-white bento-title">Think once.<br>Never think again.</h3>
+                        <a href="pages/watch.html">
+                            <img src="https://www.apple.com/v/apple-watch-ultra-2/b/images/overview/hero/apple_watch_ultra_2_hero__d97yl1c0f4qa_xlarge.jpg"
+                                onerror="this.src='https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=90&w=600&auto=format&fit=crop'"
+                                alt="Apple Watch Ultra 2" class="img-fluid mt-4 mini-card-img">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 reveal-element" id="airpods-section">
+                    <div class="mini-card light-card text-center h-100 p-4 p-lg-5">
+                        <p class="bento-eyebrow text-purple">AirPods Pro</p>
+                        <h3 class="text-dark bento-title">Adaptive Audio.<br>Now playing.</h3>
+                        <a href="pages/airpods.html">
+                            <img src="https://www.apple.com/v/airpods-pro/g/images/overview/hero/airpods_pro_hero__ei3a0n6oi4oy_xlarge.jpg"
+                                onerror="this.src='https://images.unsplash.com/photo-1646646440235-acf2ee3310e0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'"
+                                alt="AirPods Pro" class="img-fluid mt-4 mini-card-img">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Vision Pro (Cinematic Dark) ====== -->
+    <section id="vision-section" class="vision-section reveal-section text-center py-5">
+        <div class="container py-5">
+            <p class="section-label label-gradient">Apple Vision Pro</p>
+            <h2 class="hero-title"
+                style="background: linear-gradient(135deg,#fff 30%,#a8a8b3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+                Welcome to the<br>era of spatial computing.</h2>
+            <p class="hero-sub text-secondary">visionOS. An infinite canvas for apps.</p>
+            <div class="cta-links mt-4">
+                <a href="#" class="apple-cta-link text-apple-blue">Learn more ›</a>
+                <a href="#" class="apple-cta-link text-apple-blue">Watch the film ›</a>
+            </div>
+            <div class="mt-5 reveal-element">
+                <a href="pages/vision.html">
+                    <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?q=90&w=1200&auto=format&fit=crop"
+                        alt="Apple Vision Pro" class="img-fluid vision-img">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Services Banner ====== -->
+    <section class="services-section py-5">
+        <div class="container">
+            <div class="row g-3 reveal-element">
+                <div class="col-6 col-md-3">
+                    <div class="service-card text-center p-4">
+                        <div class="service-icon mb-3">📺</div>
+                        <p class="fw-semibold text-white mb-1">Apple TV+</p>
+                        <p class="small text-secondary">Originals. Only on Apple TV+</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="service-card text-center p-4">
+                        <div class="service-icon mb-3">🎵</div>
+                        <p class="fw-semibold text-white mb-1">Apple Music</p>
+                        <p class="small text-secondary">100 million songs. Lossless audio.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="service-card text-center p-4">
+                        <div class="service-icon mb-3">☁️</div>
+                        <p class="fw-semibold text-white mb-1">iCloud+</p>
+                        <p class="small text-secondary">Keep everything in sync.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="service-card text-center p-4">
+                        <div class="service-icon mb-3">🎮</div>
+                        <p class="fw-semibold text-white mb-1">Apple Arcade</p>
+                        <p class="small text-secondary">200+ exclusive games.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="apple-footer pt-5 pb-4">
+        <div class="container">
+            <p class="text-secondary small mb-4">1. Trade‑in values will vary based on the condition, year, and
+                configuration of your eligible trade‑in device. Not all devices are eligible. You must be at least 18
+                years old.</p>
+            <hr class="border-secondary opacity-25">
+            <div class="row g-4 py-4">
+                <div class="col-6 col-md-3">
+                    <h6 class="footer-heading">Shop and Learn</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="pages/store.html">Store</a></li>
+                        <li><a href="pages/mac.html">Mac</a></li>
+                        <li><a href="pages/ipad.html">iPad</a></li>
+                        <li><a href="pages/iphone.html">iPhone</a></li>
+                        <li><a href="pages/watch.html">Apple Watch</a></li>
+                        <li><a href="pages/airpods.html">AirPods</a></li>
+                        <li><a href="pages/vision.html">Vision</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="footer-heading">Services</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="pages/signin.html">Apple ID</a></li>
+                        <li><a href="pages/store.html">Apple TV+</a></li>
+                        <li><a href="pages/store.html">iCloud</a></li>
+                        <li><a href="pages/store.html">Apple Music</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="footer-heading">About Apple</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                        <li><a href="pages/signin.html">Sign In</a></li>
+                        <li><a href="pages/signup.html">Create ID</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="footer-heading">Support</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="pages/contact.html">Genius Bar</a></li>
+                        <li><a href="pages/about.html">Apple Leadership</a></li>
+                        <li><a href="pages/store.html">Find a Store</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25">
+            <div
+                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-2 pt-2">
+                <p class="text-secondary small mb-0">Copyright © 2026 Apple Inc. All rights reserved. | Dibuat oleh ISA
+                    ALI ARRUMY (24.83.1056)</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#" class="text-secondary text-decoration-none small footer-bottom-link">Privacy Policy</a>
+                    <a href="#" class="text-secondary text-decoration-none small footer-bottom-link">Terms of Use</a>
+                    <a href="#" class="text-secondary text-decoration-none small footer-bottom-link">Sales Policy</a>
+                    <a href="#" class="text-secondary text-decoration-none small footer-bottom-link">Site Map</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/App.js"></script>
+</body>
+
+</html>

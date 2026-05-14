@@ -1,0 +1,36 @@
+/* ===================================
+   vision.css — Vision Pro Specific
+   =================================== */
+
+.vision-hero-bg {
+  background: radial-gradient(ellipse at 50% 30%, #1a1035 0%, #000 70%);
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 5% 60px;
+}
+
+.hero-img { width: 100%; max-width: 900px; margin: 4rem auto 0; filter: drop-shadow(0 20px 60px rgba(191, 90, 242, 0.3)); display: flex; justify-content: center; }
+.hero-img img { 
+  width: 100%; max-width: 800px; height: auto; object-fit: contain; display: block; 
+  border-radius: 32px; 
+  border: 1px solid rgba(191, 90, 242, 0.3);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+/* Centering Fix for Vision Pro */
+.specs-section .section-title {
+  text-align: center !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+.spec-item { background: #1c1c1e; border-radius: 16px; padding: 28px 24px; border: 1px solid rgba(255,255,255,.06); text-align: center; }
+.spec-num { font-size: 2.5rem; font-weight: 700; background: linear-gradient(90deg,#bf5af2,#0071e3); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
